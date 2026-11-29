@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cloud-header.svg" width="100%" alt="Tauseef Mushtaq - Cloud, DevOps, Kubernetes" />
+<img src="assets/cloud-header.svg" width="100%" alt="Tauseef Mushtaq - Cloud, DevOps, AWS" />
 
 <a href="https://tauseef-mushtaq.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=760&lines=Cloud+Computing+Intern+%40+SNSkies+%E2%98%81%EF%B8%8F;DevOps+Engineer+%7C+Linux+%7C+Kubernetes+%7C+CI%2FCD;Building+cloud-native+apps+with+AI-assisted+development+%F0%9F%A4%96;Huawei+Cloud+certified+learner+%7C+Always+learning+more+clouds" alt="typing" />
@@ -31,7 +31,7 @@ location: Mardan, KPK, Pakistan 🇵🇰
 now: Cloud Computing Intern @ SNSkies (Pvt.) Ltd
 studying: BS Software Engineering (2nd year) @ AWKUM
 team: DeployX - DevOps Engineer
-cloud: Huawei Cloud (hands-on) + exploring AWS / Azure / GCP
+cloud: AWS Cloud (hands-on) + exploring Huawei / Azure / GCP
 devops: [Linux, Docker, Kubernetes, CI/CD, Terraform, Monitoring]
 building: scalable MERN, Next.js & cloud-native apps with AI-assisted (vibe) coding
 mindset: 'If it can be automated, it should be.'
